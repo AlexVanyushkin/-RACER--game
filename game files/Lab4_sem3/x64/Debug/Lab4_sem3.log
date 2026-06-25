@@ -1,0 +1,9 @@
+﻿  main.cpp
+C:\Users\Александр\source\repos\Lab4_sem3\main.cpp(226,29): warning C4244: аргумент: преобразование "ULONGLONG" в "unsigned int", возможна потеря данных
+C:\Users\Александр\source\repos\Lab4_sem3\main.cpp(342,76): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  Methods.cpp
+C:\Users\Александр\source\repos\Lab4_sem3\Methods.cpp(1437,62): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода...
+  Lab4_sem3.vcxproj -> C:\Users\Александр\source\repos\Lab4_sem3\x64\Debug\Lab4_sem3.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
